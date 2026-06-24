@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devboard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6d28d9, #9333ea, #c084fc);
+    color: white;
+}
+
+.card {
+    width: 320px;
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.stat {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.15);
+}
+
+.stat h2 {
+    font-size: 1.4rem;
+}
+
+.stat span {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Devboard</h1>
+        <p>Developer Task Tracker</p>
+
+        <div class="stats">
+            <div class="stat">
+                <h2>12</h2>
+                <span>Tasks</span>
+            </div>
+            <div class="stat">
+                <h2>5</h2>
+                <span>In Progress</span>
+            </div>
+            <div class="stat">
+                <h2>7</h2>
+                <span>Done</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
